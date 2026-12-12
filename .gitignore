@@ -1,16 +1,26 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
 
 # Jupyter
 .ipynb_checkpoints/
 
+# Secrets / local settings
+.env
+
+# Office temporary and lock files (e.g. open Word report)
+~$*
+*.tmp
+
 # OS / editor
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/

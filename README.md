@@ -1,17 +1,32 @@
-ITS8080 Energy Data Science – HEMS project
+# ITS8080 Energy Data Science – HEMS project
 
-Structure
-data/ – training, forecast and optimization CSV files
-notebooks/hems_project.ipynb – all code
-figures/ – plots
+Semester project for ITS8080 Energy Data Science (Tallinn University of Technology).
+The notebook builds a data science workflow for a home energy management system (HEMS):
+data dictionary and visualisation, time series decomposition, data cleaning and imputation,
+feature engineering, baselines and walk-forward evaluation, statistical (AR) and machine learning
+(gradient boosting) models, a 7-day rolling demand forecast with 80 % prediction intervals,
+and a 24-hour linear optimisation of a home battery.
 
-How to run
-bash
+**View the notebook:** [nbviewer](https://nbviewer.org/github/chris-loog/hems-project/blob/main/notebooks/hems_project.ipynb)
+
+## Structure
+
+| Path | Content |
+|---|---|
+| `data/` | Dataset 253126: training, forecast and optimisation CSV files |
+| `notebooks/hems_project.ipynb` | All code, Tasks 1–11 |
+| `figures/` | Figures saved by the notebook |
+| `requirements.txt` | Python packages |
+
+## How to run
+
+```bash
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook notebooks/hems_project.ipynb
+```
 
-Run all cells from top to bottom. Random seeds are fixed in the first cell.
+## Author
 
-Author: Chris Andreas Loog
+Chris Andreas Loog, 253126IAPM
